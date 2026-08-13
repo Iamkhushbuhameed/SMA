@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.student-table-container {
+  height: 250px;
+  overflow-y: auto;
+}
