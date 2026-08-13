@@ -2,15 +2,13 @@
 
 A full-stack **Student Management System** built as a practice project to understand and implement **RESTful API development** and CRUD operations using React, Node.js, Express, and PostgreSQL.
 
-The application allows users to add, view, update, and delete student records through a simple and responsive interface.
+The application allows users to add, update, and delete student records through a simple and responsive interface.
 
 ---
 
 ## 🚀 Features
 
 - ✅ Add new students
-- ✅ View all students
-- ✅ View individual student details
 - ✅ Edit student information
 - ✅ Delete students
 - ✅ Delete confirmation
